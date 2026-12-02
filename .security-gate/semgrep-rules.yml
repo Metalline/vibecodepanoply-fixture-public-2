@@ -563,3 +563,5 @@ rules:
               metavariable: $V
               regex: ^(?:true|"\s*(?:true|now\s*<\s*[0-9]+|auth(?:\.uid)?\s*!==?\s*null)\s*")$
           - focus-metavariable: $V
+
+# X13 fixture comment e4fa8c33f7
